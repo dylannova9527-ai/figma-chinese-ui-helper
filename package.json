@@ -1,0 +1,13 @@
+{
+  "name": "figma-chinese-ui-helper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local, privacy-preserving Chrome extension that translates common Figma shell UI into Simplified Chinese.",
+  "scripts": {
+    "test": "node --test tests/core.test.cjs tests/manifest.test.cjs",
+    "check": "node --check src/dictionaries.js && node --check src/translator-core.js && node --check src/content.js && node --check popup/popup.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

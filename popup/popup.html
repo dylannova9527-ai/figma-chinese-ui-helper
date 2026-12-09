@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Figma Chinese UI Helper</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <div class="heading">
+        <div class="mark" aria-hidden="true">中</div>
+        <div>
+          <h1>Figma Chinese UI Helper</h1>
+          <p>本地界面翻译</p>
+        </div>
+      </div>
+
+      <label class="switch-row" for="enabled">
+        <span>
+          <strong>启用中文界面</strong>
+          <small id="status">正在读取状态…</small>
+        </span>
+        <input id="enabled" type="checkbox" role="switch">
+      </label>
+
+      <p class="note">
+        只翻译 Figma 的菜单、面板和提示。不会翻译画布文字、文件名和图层名，也不会上传任何数据。
+      </p>
+      <p class="footnote">切换后，已打开的 Figma 页面会立即更新。</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

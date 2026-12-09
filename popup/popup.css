@@ -1,0 +1,131 @@
+:root {
+  color-scheme: light dark;
+  font-family:
+    Inter,
+    "Noto Sans SC",
+    "Microsoft YaHei UI",
+    "Microsoft YaHei",
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  margin: 0;
+  color: #18181b;
+  background: #ffffff;
+}
+
+main {
+  padding: 20px;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.mark {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 12px;
+  color: #ffffff;
+  background: #0d99ff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.heading p {
+  margin-top: 2px;
+  color: #71717a;
+  font-size: 12px;
+}
+
+.switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 14px;
+  border: 1px solid #e4e4e7;
+  border-radius: 12px;
+  background: #fafafa;
+  cursor: pointer;
+}
+
+.switch-row span {
+  display: grid;
+  gap: 3px;
+}
+
+.switch-row strong {
+  font-size: 13px;
+}
+
+.switch-row small {
+  color: #71717a;
+  font-size: 11px;
+}
+
+input[role="switch"] {
+  width: 36px;
+  height: 20px;
+  margin: 0;
+  accent-color: #0d99ff;
+}
+
+.note {
+  margin-top: 14px;
+  color: #3f3f46;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.footnote {
+  margin-top: 10px;
+  color: #a1a1aa;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    color: #fafafa;
+    background: #18181b;
+  }
+
+  .heading p,
+  .switch-row small {
+    color: #a1a1aa;
+  }
+
+  .switch-row {
+    border-color: #3f3f46;
+    background: #27272a;
+  }
+
+  .note {
+    color: #d4d4d8;
+  }
+
+  .footnote {
+    color: #71717a;
+  }
+}
